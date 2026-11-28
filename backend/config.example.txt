@@ -1,0 +1,20 @@
+# Database Configuration
+DATABASE_URL=postgresql://user:password@localhost:5432/reddit_marketing_saas
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_ANON_KEY=your-supabase-anon-key
+SUPABASE_SERVICE_KEY=your-supabase-service-key
+
+# Reddit API Configuration
+REDDIT_CLIENT_ID=your-reddit-client-id
+REDDIT_CLIENT_SECRET=your-reddit-client-secret
+REDDIT_USERNAME=your-reddit-username
+REDDIT_PASSWORD=your-reddit-password
+
+# OpenAI Configuration
+OPENAI_API_KEY=your-openai-api-key
+
+# Application Configuration
+ENVIRONMENT=development
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000 
